@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Nexsys — Automatize. Evolua. Domine.</title>
+  <meta name="description"
+    content="A Nexsys cria sistemas sob medida que simplificam processos e dão mais controle ao seu negócio.">
+  <meta name="color-scheme" content="dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="nexsys.css">
+<script src="nexsys,.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <div class="wrap">
+      <nav aria-label="Principal">
+        <a class="logo" href="#inicio" aria-label="Nexsys, início"><img class="mark"
+            src="data:image/webp;base64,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"
+            alt="" width="40" height="40"></a>
+        <div class="links">
+          <a href="#servicos">Serviços</a>
+          <a href="#projetos">Projetos</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#contato">Contato</a>
+          <a class="btn sm"
+            href="https://wa.me/5591982991931?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Nexsys%20e%20quero%20um%20or%C3%A7amento."
+            target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">Software sob medida</span>
+          <h1><span>Automatize.</span><span>Evolua.</span><span>Domine.</span></h1>
+          <p class="lead">Sistemas sob medida que simplificam processos e dão mais controle ao seu negócio.</p>
+          <form class="start" id="s" novalidate>
+            <label for="n0" class="sr">Seu e-mail</label>
+            <input id="n0" type="email" placeholder="Digite seu e-mail" autocomplete="email" required>
+            <button class="btn" type="submit">Continuar</button>
+          </form>
+          <ul class="trust">
+            <li>Prazo e valor claros</li>
+            <li>Atendimento direto</li>
+            <li>Dados protegidos (LGPD)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos">
+      <div class="wrap">
+        <span class="eyebrow dk">O que fazemos</span>
+        <h2>Soluções simples para o seu negócio crescer</h2>
+        <p class="sub">Escolha uma área e veja como a Nexsys pode ajudar.</p>
+        <div class="tabs" role="tablist" aria-label="Serviços">
+          <button role="tab" aria-selected="true" data-t="0">Sistemas</button>
+          <button role="tab" aria-selected="false" data-t="1">Sites</button>
+          <button role="tab" aria-selected="false" data-t="2">Automações</button>
+          <button role="tab" aria-selected="false" data-t="3">Aplicativos</button>
+        </div>
+        <div class="tpanel" id="tp" role="tabpanel">
+          <div>
+            <h3 id="tpt"></h3>
+            <p id="tpd"></p>
+          </div>
+          <div>
+            <ul id="tpl"></ul><a class="btn" href="#contato">Falar com a Nexsys</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos">
+      <div class="wrap">
+        <span class="eyebrow dk">Portfólio</span>
+        <h2>Sistemas sob medida</h2>
+        <p class="sub">Alguns exemplos de sites e sistemas que a Nexsys criou.</p>
+        <div class="car">
+          <div class="car-head">
+            <p class="hint">Toque em um projeto para ver o modelo</p>
+            <div class="car-btns"><button type="button" class="cb" id="cprev" aria-label="Anterior">‹</button><button
+                type="button" class="cb" id="cnext" aria-label="Próximo">›</button></div>
+          </div>
+          <div class="cards" id="track" tabindex="-1">
+            <article class="pcard" data-p="0" tabindex="0" role="button" aria-label="Abrir modelo do site Loja Aurora">
+              <div class="shot s1" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="pbody"><small>E-commerce</small>
+                <h3>Loja Aurora</h3>
+                <p>Loja virtual com catálogo, carrinho e pagamento por Pix e cartão.</p>
+                <div class="tags"><span>Loja online</span><span>Pix</span></div>
+              </div>
+            </article>
+            <article class="pcard" data-p="1" tabindex="0" role="button" aria-label="Abrir modelo do site ClínicaPlus">
+              <div class="shot s2" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="pbody"><small>Saúde</small>
+                <h3>ClínicaPlus</h3>
+                <p>Agendamento de consultas com lembretes automáticos por WhatsApp.</p>
+                <div class="tags"><span>Agenda</span><span>WhatsApp</span></div>
+              </div>
+            </article>
+            <article class="pcard" data-p="2" tabindex="0" role="button" aria-label="Abrir modelo do site LogiTrack">
+              <div class="shot s3" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="pbody"><small>Logística</small>
+                <h3>LogiTrack</h3>
+                <p>Painel para acompanhar entregas e rotas em tempo real.</p>
+                <div class="tags"><span>Dashboard</span><span>Tempo real</span></div>
+              </div>
+            </article>
+            <article class="pcard" data-p="3" tabindex="0" role="button"
+              aria-label="Abrir modelo do site Estoque Fácil">
+              <div class="shot s4" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="pbody"><small>Varejo</small>
+                <h3>Estoque Fácil</h3>
+                <p>Controle de estoque com alertas de reposição e relatórios.</p>
+                <div class="tags"><span>Sistema</span><span>Relatórios</span></div>
+              </div>
+            </article>
+            <article class="pcard" data-p="4" tabindex="0" role="button"
+              aria-label="Abrir modelo do site Academia Vértice">
+              <div class="shot s5" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="pbody"><small>Fitness</small>
+                <h3>Academia Vértice</h3>
+                <p>Site com matrícula online, planos e área do aluno.</p>
+                <div class="tags"><span>Matrícula</span><span>Área do aluno</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="como">
+      <div class="wrap">
+        <span class="eyebrow dk">Como funciona</span>
+        <h2>Do primeiro contato ao lançamento</h2>
+        <div class="steps">
+          <div class="step"><span>01</span>
+            <h3>Conte sua ideia</h3>
+            <p>Fale o que você precisa pelo formulário ou WhatsApp.</p>
+          </div>
+          <div class="step"><span>02</span>
+            <h3>Receba a proposta</h3>
+            <p>Escopo, prazo e valor claros, sem surpresas.</p>
+          </div>
+          <div class="step"><span>03</span>
+            <h3>Acompanhe a criação</h3>
+            <p>Você vê o projeto evoluindo e dá o seu feedback.</p>
+          </div>
+          <div class="step"><span>04</span>
+            <h3>Lance e evolua</h3>
+            <p>Entregamos e seguimos ajustando com você.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre">
+      <div class="wrap">
+        <div class="about">
+          <h2>Quem somos</h2>
+          <p>Na Nexsys, transformamos ideias em soluções digitais que fazem diferença no dia a dia das empresas. Criamos
+            sistemas modernos, práticos e personalizados que simplificam processos, aumentam a produtividade e dão mais
+            controle ao seu negócio. Se você busca inovação, eficiência e resultados reais, a Nexsys é a parceira certa
+            para levar sua empresa ao próximo nível.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="duvidas">
+      <div class="wrap faq">
+        <div><span class="eyebrow dk">Dúvidas</span>
+          <h2>Ficou com alguma dúvida?</h2>
+          <p class="sub" style="margin:0">Respostas rápidas para as perguntas mais comuns.</p>
+        </div>
+        <div>
+          <details>
+            <summary>Quanto tempo leva para ficar pronto?</summary>
+            <p>Depende do tamanho do projeto. Sites simples ficam prontos em poucos dias e sistemas sob medida em
+              algumas semanas. Você recebe um prazo claro na proposta.</p>
+          </details>
+          <details>
+            <summary>Preciso entender de tecnologia?</summary>
+            <p>Não. Você conta o que precisa com suas palavras e nós cuidamos de toda a parte técnica, explicando cada
+              etapa de forma simples.</p>
+          </details>
+          <details>
+            <summary>Posso pedir ajustes depois da entrega?</summary>
+            <p>Pode. Acompanhamos o uso do sistema e fazemos melhorias conforme o seu negócio evolui.</p>
+          </details>
+          <details>
+            <summary>Como funciona o orçamento?</summary>
+            <p>Você envia sua ideia pelo formulário ou WhatsApp, conversamos e enviamos uma proposta com escopo, prazo e
+              valor antes de qualquer compromisso.</p>
+          </details>
+          <details>
+            <summary>Meus dados ficam seguros?</summary>
+            <p>Sim. Seguimos a LGPD e usamos os dados apenas para atender o seu contato. Veja a Política de Privacidade
+              no rodapé.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato">
+      <div class="wrap">
+        <div class="contact">
+          <div>
+            <h2>Vamos construir sua solução juntos</h2>
+            <p>Conte o que você precisa e a equipe da Nexsys responde por e-mail ou telefone.</p>
+            <a class="btn" href="https://wa.me/5591982991931" target="_blank" rel="noopener">+55 91 98299-1931</a>
+          </div>
+          <form id="f" novalidate>
+            <label for="nome">Nome completo</label>
+            <input class="f" id="nome" name="nome" autocomplete="name" placeholder="Maria Silva" required>
+            <label for="email">E-mail</label>
+            <input class="f" id="email" name="email" type="email" autocomplete="email" placeholder="voce@empresa.com"
+              required>
+            <label for="tel">Telefone (opcional)</label>
+            <input class="f" id="tel" name="telefone" type="tel" autocomplete="tel" placeholder="(91) 90000-0000">
+            <label for="msg">O que você quer criar?</label>
+            <textarea id="msg" name="mensagem" placeholder="Ex.: um sistema para controlar o estoque da minha loja"
+              required></textarea>
+            <input class="hp" type="text" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <label class="chk"><input type="checkbox" id="ok" name="aceite" required>
+              <span>Li e aceito os <a href="#termos" data-open="termos">Termos de Uso</a> e a <a href="#privacidade"
+                  data-open="privacidade">Política de Privacidade</a>.</span></label>
+            <button class="btn" type="submit">Enviar mensagem</button>
+            <p class="status" id="st" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap band">
+        <h2>O mercado não para. E você, vai parar de se atualizar?</h2>
+        <a class="btn"
+          href="https://wa.me/5591982991931?text=Ol%C3%A1%2C%20quero%20atualizar%20meu%20neg%C3%B3cio%20com%20a%20Nexsys."
+          target="_blank" rel="noopener">Atualizar meu negócio</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a class="logo" href="#inicio" aria-label="Nexsys, início"><img class="mark"
+          src="data:image/webp;base64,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"
+          alt="" width="40" height="40"><span>Nexsys</span></a>
+      <a class="btn" href="https://wa.me/5591982991931" target="_blank" rel="noopener">Falar no WhatsApp</a>
+      <nav class="legal" aria-label="Legal">
+        <a href="#termos" data-open="termos">Termos de Uso</a>
+        <a href="#privacidade" data-open="privacidade">Política de Privacidade</a>
+        <a href="#cookies" data-open="cookies">Política de Cookies</a>
+        <a href="#direitos" data-open="direitos">Seus direitos (LGPD)</a>
+      </nav>
+      <small>© <span id="ano">2026</span> Nexsys. Todos os direitos reservados.</small>
+    </div>
+  </footer>
+
+  <a class="fab" href="https://wa.me/5591982991931?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Nexsys." target="_blank"
+    rel="noopener" aria-label="Conversar no WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path
+        d="M12 0C5.4 0 .1 5.3.1 11.9c0 2.1.6 4.1 1.6 5.9L0 24l6.4-1.7c1.7.9 3.600 1.400 5.600 1.400 6.500 0 11.900-5.300 11.900-11.900 0-3.200-1.200-6.200-3.500-8.400A11.900 11.900 0 0 0 12 0zm0 21.700c-1.800 0-3.500-.5-5-1.400l-.4-.2-3.800 1 1-3.700-.2-.4a9.800 9.800 0 0 1-1.500-5.200C2.100 6.500 6.600 2 12 2c2.600 0 5.100 1 6.900 2.900a9.700 9.700 0 0 1 2.900 6.900c0 5.400-4.400 9.900-9.800 9.900zm5.400-7.400c-.3-.1-1.800-.9-2-1-.3-.1-.5-.1-.7.100l-.9 1.100c-.2.200-.3.200-.6.100-1.700-.8-2.800-1.500-3.900-3.400-.3-.5.300-.5.900-1.500.1-.2.100-.4 0-.5l-.9-2.100c-.2-.5-.4-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1 1-1 2.500s1.100 2.900 1.200 3.100c.1.200 2.100 3.200 5.100 4.500 1.900.8 2.600.9 3.600.7.600-.1 1.800-.7 2-1.400.3-.7.300-1.300.2-1.400-.1-.1-.3-.2-.6-.3z" />
+    </svg>
+  </a>
+
+
+  <dialog id="d-termos" aria-labelledby="t1">
+    <div class="dlg"><button class="x" data-close aria-label="Fechar">×</button>
+      <h2 id="t1">Termos de Uso</h2><small>Última atualização: novembro de 2026</small>
+      <h3>1. Aceitação</h3>
+      <p>Ao acessar este site ou enviar o formulário, você concorda com estes termos. Se não concordar, não utilize o
+        site.</p>
+      <h3>2. Sobre a Nexsys</h3>
+      <p>A Nexsys desenvolve sistemas, sites e soluções digitais sob medida. As informações deste site têm caráter
+        informativo e não constituem proposta comercial.</p>
+      <h3>3. Uso permitido</h3>
+      <p>Você se compromete a usar o site de forma lícita, sem tentar acessar áreas restritas, sobrecarregar a
+        infraestrutura ou enviar conteúdo falso, ofensivo ou que viole direitos de terceiros.</p>
+      <h3>4. Contato e propostas</h3>
+      <p>Mensagens enviadas pelo formulário não criam contrato. Prazos, valores e escopo só valem após proposta e aceite
+        formal entre as partes.</p>
+      <h3>5. Propriedade intelectual</h3>
+      <p>Marca, logotipo, textos, layout e código deste site pertencem à Nexsys. É proibida a reprodução sem autorização
+        prévia.</p>
+      <h3>6. Limitação de responsabilidade</h3>
+      <p>Fazemos o possível para manter o site disponível e correto, mas não garantimos funcionamento ininterrupto nem
+        ausência de erros.</p>
+      <h3>7. Alterações e foro</h3>
+      <p>Estes termos podem ser atualizados a qualquer momento. Fica eleito o foro do domicílio do consumidor, conforme
+        a legislação brasileira.</p>
+      <p><small>Dúvidas: WhatsApp +55 91 98299-1931.</small></p>
+    </div>
+  </dialog>
+
+  <dialog id="d-privacidade" aria-labelledby="t2">
+    <div class="dlg"><button class="x" data-close aria-label="Fechar">×</button>
+      <h2 id="t2">Política de Privacidade</h2><small>Última atualização: novembro de 2026</small>
+      <h3>Dados que coletamos</h3>
+      <p>Nome, e-mail, telefone (opcional) e o conteúdo da mensagem que você envia pelo formulário. Também podemos
+        coletar dados técnicos de navegação, como tipo de dispositivo e páginas acessadas.</p>
+      <h3>Para que usamos</h3>
+      <p>Responder ao seu contato, elaborar propostas, melhorar o site e cumprir obrigações legais.</p>
+      <h3>Base legal</h3>
+      <p>Seu consentimento (art. 7º, I da LGPD) e, quando for o caso, procedimentos preliminares relacionados a
+        contrato.</p>
+      <h3>Compartilhamento</h3>
+      <p>Não vendemos seus dados. Eles podem ser tratados por fornecedores que hospedam o site e processam os
+        formulários, sempre para as finalidades acima.</p>
+      <h3>Armazenamento e segurança</h3>
+      <p>Mantemos os dados pelo tempo necessário para o atendimento e para obrigações legais, com medidas técnicas para
+        protegê-los.</p>
+      <h3>Seus direitos</h3>
+      <p>Você pode pedir acesso, correção, exclusão, portabilidade ou revogação do consentimento a qualquer momento.
+        Veja a seção “Seus direitos (LGPD)”.</p>
+    </div>
+  </dialog>
+
+  <dialog id="d-cookies" aria-labelledby="t3">
+    <div class="dlg"><button class="x" data-close aria-label="Fechar">×</button>
+      <h2 id="t3">Política de Cookies</h2><small>Última atualização: novembro de 2026</small>
+      <h3>O que são</h3>
+      <p>Cookies e armazenamento local são pequenos arquivos que guardam preferências no seu navegador.</p>
+      <h3>Como usamos</h3>
+      <p>Usamos apenas o essencial: lembrar que você viu o aviso de cookies. Se adicionarmos ferramentas de análise ou
+        publicidade, pediremos sua autorização antes.</p>
+      <h3>Como gerenciar</h3>
+      <p>Você pode apagar ou bloquear cookies nas configurações do seu navegador. Isso não impede o uso do site.</p>
+    </div>
+  </dialog>
+
+  <dialog id="d-direitos" aria-labelledby="t4">
+    <div class="dlg"><button class="x" data-close aria-label="Fechar">×</button>
+      <h2 id="t4">Seus direitos (LGPD)</h2>
+      <p>Pela Lei Geral de Proteção de Dados (Lei 13.709/2018), você pode solicitar:</p>
+      <ul>
+        <li>confirmação de que tratamos seus dados e acesso a eles;</li>
+        <li>correção de dados incompletos ou desatualizados;</li>
+        <li>anonimização, bloqueio ou exclusão de dados desnecessários;</li>
+        <li>portabilidade dos dados;</li>
+        <li>informação sobre com quem compartilhamos;</li>
+        <li>revogação do consentimento.</li>
+      </ul>
+      <p>Para exercer esses direitos, envie uma mensagem pelo formulário de contato indicando o pedido ou fale pelo
+        WhatsApp +55 91 98299-1931. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
+    </div>
+  </dialog>
+
+  <dialog id="d-modelo" aria-label="Modelo do site"><button class="x" data-close aria-label="Fechar">×</button>
+    <div class="mhead"><span class="dots"></span><span class="url">Modelo de exemplo · pode clicar e interagir</span>
+    </div>
+    <iframe id="mframe" title="Modelo do site" sandbox="allow-scripts"></iframe>
+  </dialog>
+
+  <div id="rk" role="alertdialog" aria-live="polite" aria-label="Enviando mensagem">
+    <div class="rk-box">
+      <div class="rk-wait" style="display:contents">
+        <div class="sky"><span class="st" style="left:8%;animation-delay:-0.1s;animation-duration:0.9s"></span><span
+            class="st" style="left:20%;animation-delay:-0.6s;animation-duration:1.1s"></span><span class="st"
+            style="left:33%;animation-delay:-0.3s;animation-duration:0.8s"></span><span class="st"
+            style="left:47%;animation-delay:-0.9s;animation-duration:1.2s"></span><span class="st"
+            style="left:60%;animation-delay:-0.2s;animation-duration:0.9s"></span><span class="st"
+            style="left:72%;animation-delay:-0.7s;animation-duration:1.0s"></span><span class="st"
+            style="left:85%;animation-delay:-0.4s;animation-duration:0.8s"></span><span class="st"
+            style="left:93%;animation-delay:-0.8s;animation-duration:1.1s"></span><span class="st"
+            style="left:14%;animation-delay:-0.5s;animation-duration:1.3s"></span><span class="st"
+            style="left:66%;animation-delay:-0.05s;animation-duration:1.2s"></span>
+          <div class="rocket"><svg viewBox="0 0 90 140" aria-hidden="true">
+              <g class="flame">
+                <path d="M33 100 Q45 150 57 100Z" fill="#8fd0ff" />
+                <path d="M38 100 Q45 130 52 100Z" fill="#fff" />
+              </g>
+              <path d="M45 6C66 24 70 60 66 100H24C20 60 24 24 45 6Z" fill="#f2f4f6" />
+              <path d="M24 100 8 118V86L26 70ZM66 100l16 18V86L64 70Z" fill="#8fd0ff" />
+              <circle cx="45" cy="52" r="12" fill="#161616" />
+              <circle cx="45" cy="52" r="7" fill="#8fd0ff" />
+              <path d="M45 6C54 14 60 24 62 34H28C30 24 36 14 45 6Z" fill="#8fd0ff" />
+            </svg></div>
+        </div>
+        <h3>Decolando sua mensagem…</h3>
+        <p>Aguarde só um instante.</p>
+        <div class="bar"><b></b></div>
+      </div>
+      <div class="rk-res">
+        <div class="tick" id="rkIcon">✓</div>
+        <h3 id="rkT">Mensagem enviada!</h3>
+        <p id="rkP">Recebemos seu contato e responderemos em breve.</p><button class="btn" type="button"
+          id="rkOk">Fechar</button>
+      </div>
+    </div>
+  </div>
+  <div class="ck" id="ck" role="region" aria-label="Aviso de cookies">
+    <p>Usamos apenas cookies essenciais para o site funcionar. <a href="#cookies" data-open="cookies">Saiba mais</a></p>
+    <button class="btn sm" id="ckok" type="button">Entendi</button>
+  </div>
+</body>
+
+</html>
